@@ -44,8 +44,8 @@ Page Size
  right: <value><units>
  top: <value><units>
  bottom: <value><units>
- recto-verso <no-args> or
- recto-verso: force
+recto-verso <no-args> or
+recto-verso: force
 ```
 The `{page}` directive is used to set the page's dimensions.
 `size` is used to use a standard predefined size. Alternately
