@@ -1,8 +1,6 @@
-v0.1.7
-
 The Typesetting Markup Language (TML)
 ===============================
-
+*v0.1.7*
 ## Conventions used in this manual
 
 Following is an example of the conventions used throughout this
