@@ -10,18 +10,18 @@ document:
 
 ### Style
 ```
-**{epigraphs}**
-family: \<string\>
-font: \<string\>
-size: \<value\>
-color: \<string\>
-lead: \<value\>
+{epigraphs}
+family: <string>
+font: <string>
+size: <value>
+color: <string>
+lead: <value>
 ```
 ### Usage
 ```
-**[epigraph]**
-**...**
-**[end]**
+[epigraph]
+...
+[end]
 ```
 In this example, *Style* refers to an element's *style definition*. A
 *style* *definition* describes how a particular element will look like
@@ -35,12 +35,12 @@ an element's style once for the entire document, it is possible to set
 the style for an individual occurance of an element by specifying these
 options immediately after the element's `[tag]`. For example,
 to set the color for this instance of `[epigraph]`:
-
-**[epigraph]**
-***color:*** blue
+```
+[epigraph]
+color: blue
 ...text...
-**[end]**
-
+[end]
+```
 In this example, the scope of the `color: blue` begins at
 `[epigraph] ` and ends at `[end]`. This differs from
 the *style definition* for `{epigraph}`, which applies
@@ -57,10 +57,10 @@ In the *style definition* in the example above, we see
 describes the conventions used when listing
 `option: value pairs`.
 
----------------------------------------------------------------------------------------------------------------------
+```
   Identifier    Description
-  \<string\>    A string of text. For example, a chapter or heading title, or perhaps a font name. Strings do not need to be enclosed in quotation marks. A quotation character within a string will need to be preceeded enclosed by square brackets [”]
-  \<value\>     A numerical value.
-  \<unit\>      A unit of measure. *TML*recognizes centimeters (cm), inches (in), points (p), picas (P).
-  \<no-args\>   This means this means this option does not take any arguments, in which case the option is invoked without any colon. (i.e.: caps vs caps:)
----------------------------------------------------------------------------------------------------------------------
+  <string>    A string of text. For example, a chapter or heading title, or perhaps a font name. Strings do not need to be enclosed in quotation marks. A quotation character within a string will need to be preceeded enclosed by square brackets [”]
+  <value>     A numerical value.
+  <unit>      A unit of measure. *TML*recognizes centimeters (cm), inches (in), points (p), picas (P).
+  <no-args>   This means this means this option does not take any arguments, in which case the option is invoked without any colon. (i.e.: caps vs caps:)
+```
