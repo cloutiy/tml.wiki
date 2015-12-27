@@ -112,8 +112,10 @@ Example:
 ```
 {headers}
 The documentation for this section is incomplete.
-
-Header Variables 
+```
+Header Variables
+-----------
+The documentation for this section is incomplete. 
 ```                             
   \\E\*[\$TITLE]             the current argument passed to .TITLE
   \\E\*[\$DOCTITLE]          the current argument passed to .DOCTITLE
