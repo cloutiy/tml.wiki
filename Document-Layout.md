@@ -36,16 +36,16 @@ Page Size
 ```
 {page}
 #dimensions
-papersize: letter|legal|trade ...
-width: <value><units>
-length: <value><units>
+ papersize: letter|legal|trade ...
+ width: <value><units>
+ length: <value><units>
 #margins
-left: <value><units>
-right: <value><units>
-top: <value><units>
-bottom: <value><units>
-recto-verso <no-args> or
-recto-verso: force
+ left: <value><units>
+ right: <value><units>
+ top: <value><units>
+ bottom: <value><units>
+ recto-verso <no-args> or
+ recto-verso: force
 ```
 The `{page}` directive is used to set the page's dimensions.
 `size` is used to use a standard predefined size. Alternately
@@ -109,93 +109,56 @@ Headers
  none    <no-args>
 ```
 Example:
-
-~~~~ {.western}
+```
 {headers}
-~~~~
+The documentation for this section is incomplete.
 
-\
-
-\
-
-  -------------------------- ------------------------------------------------------------------------------------------------------------------------
-  Header Variables           \
-                             
-
+Header Variables 
+```                             
   \\E\*[\$TITLE]             the current argument passed to .TITLE
-
   \\E\*[\$DOCTITLE]          the current argument passed to .DOCTITLE
-
   \\E\*[\$DOC\_TYPE]         the NAMED argument passed to .DOCTYPE
-
   \\E\*[\$AUTHOR]            the current first argument passed to .AUTHOR
-
   \\E\*[\$CHAPTER\_STRING]   he current argument passed to .CHAPTER\_STRING. If not specified, will use “Chapter” as the chapter string by default.
-
   \\E\*[\$CHAPTER]           The current chapter number.
-
   \\E\*[\$CHAPTER\_TITLE]    The current argument passed to .CHAPTER\_TITLE
-
   \#                         To replace a header string with page number.
-
   \\\*[PAGE\#]               To include page number as part of a string.
-  -------------------------- ------------------------------------------------------------------------------------------------------------------------
-
-\
-
-Footers {.western}
+```
+Footers
 -------
-
+```
 {footers}
-
-/\* not available yet \*/
-
-\
-
-Margins {.western}
+Not implemented yet.
+```
+Margins
 -------
-
-**{margins}**
-
-left: \<value\>\<units\>
-
-right: \<value\>\<units\>
-
-top: \<value\>\<units\>
-
-bottom: \<value\>\<units\>
-
-\
-
-Pagination {.western}
+```
+{margins}
+left:  <value><units>
+right: <value><units>
+top:   <value><units>
+bottom:<value><units>
+```
+Pagination
 ----------
 
-### Style {.western}
-
-**{pagination}**
-
+### Style
+```
+{pagination}
 style: roman|ROMAN|alpha|ALPHA|digit
-
 position:top-left|top-center|top-right|bottom-left|bottom-center|bottom-right
-
-family: \<string\>
-
-font: \<value\>
-
-size: \<string\>
-
-color: \<string\>
-
+family: <string>
+font: <value>
+size: <string>
+color: <string>
 on-first-page //Paginate the first page.
-
 hyphenate-page-numbers //For example: -3-
-
-### Toggles {.western}
-
-{pagination: on}
-
-{pagination: off}
-
-{page \#\<value\>} //Sets the page number to \<value\>.
-
-\
+```
+### Toggles
+Pagination toggles turn directives on/off or set specific values for certain options.
+```
+{pagination: on}    //Turn on pagination
+{pagination: off}   //Turn off pagination
+{page #<value>}     //Sets the page number to <value>.
+```
