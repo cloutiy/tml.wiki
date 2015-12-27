@@ -117,15 +117,15 @@ Header Variables
 -----------
 The documentation for this section is incomplete. 
 ```                             
-  \\E\*[\$TITLE]             the current argument passed to .TITLE
-  \\E\*[\$DOCTITLE]          the current argument passed to .DOCTITLE
-  \\E\*[\$DOC\_TYPE]         the NAMED argument passed to .DOCTYPE
-  \\E\*[\$AUTHOR]            the current first argument passed to .AUTHOR
-  \\E\*[\$CHAPTER\_STRING]   he current argument passed to .CHAPTER\_STRING. If not specified, will use “Chapter” as the chapter string by default.
-  \\E\*[\$CHAPTER]           The current chapter number.
-  \\E\*[\$CHAPTER\_TITLE]    The current argument passed to .CHAPTER\_TITLE
-  \#                         To replace a header string with page number.
-  \\\*[PAGE\#]               To include page number as part of a string.
+  \E*[$TITLE]             the current argument passed to .TITLE
+  \E*[$DOCTITLE]          the current argument passed to .DOCTITLE
+  \E*[$DOC_TYPE]         the NAMED argument passed to .DOCTYPE
+  \E*[$AUTHOR]            the current first argument passed to .AUTHOR
+  \E*[$CHAPTER_STRING]   he current argument passed to .CHAPTER\_STRING. If not specified, will use “Chapter” as the chapter string by default.
+  \E*[$CHAPTER]           The current chapter number.
+  \E*[$CHAPTER_TITLE]    The current argument passed to .CHAPTER_TITLE
+  #                         To replace a header string with page number.
+  \*[PAGE#]               To include page number as part of a string.
 ```
 Footers
 -------
