@@ -3,25 +3,26 @@ v0.1.7
 The Typesetting Markup Language (TML)
 ===============================
 
-**Conventions used in this manual**
+## Conventions used in this manual
 
 Following is an example of the conventions used throughout this
 document:
 
 ### Style
-
+```
 **{epigraphs}**
 family: \<string\>
 font: \<string\>
 size: \<value\>
 color: \<string\>
 lead: \<value\>
-
+```
 ### Usage
+```
 **[epigraph]**
 **...**
 **[end]**
-
+```
 In this example, *Style* refers to an element's *style definition*. A
 *style* *definition* describes how a particular element will look like
 throughout the document. *Style definitions* should be defined at the
