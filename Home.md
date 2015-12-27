@@ -1,9 +1,9 @@
 v0.1.7
 
-**The Typesetting Markup Language**
-
-Conventions used in this manual
+The Typesetting Markup Language (TML)
 ===============================
+
+**Conventions used in this manual**
 
 Following is an example of the conventions used throughout this
 document:
