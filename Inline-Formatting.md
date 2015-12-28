@@ -42,4 +42,5 @@ Examples:
 ```
 He <i<always> gets the job done.
 The <size +4<big> <b<black> dog.
+Some <caps, bold, extend 3<big stretched out text>.
 ```
