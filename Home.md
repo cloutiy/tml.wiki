@@ -14,6 +14,8 @@ Although usable, it is still a proof of concept, an experiment and an attempt to
 As a starting point, I recommend you have a look at the `tests` folder to see examples of what TML markup looks like.
 Examples of complete works typeset using `TML`, or a combination of `TML` and `groff` will be added shortly.
 
+Extensive documentation can be found in the sidebar to the right of this page ->
+
 ## Conventions used in this manual
 
 Following is an example of the conventions used throughout this
